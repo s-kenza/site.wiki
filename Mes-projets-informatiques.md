@@ -38,3 +38,22 @@ Ce projet m'a appris à bien structurer un site vitrine tout en sélectionnant l
 
 ## Apports
 Ce projet m'a permis de savoir quelles informations étaient nécessaires dans un site vitrine et comment le structurer. 
+
+
+# JavaGame
+
+## Présentation
+* _**Nom du projet**_ : Asteroids
+* _**Mots-clés**_ : JAVA, POO, framework, jeu
+* _**Contexte**_ : Projet de module de programmation orientée objet 
+* _**But**_ : Créer un jeu inspiré d'Asteroids
+
+## Conditions de réalisation
+* _**Nombre d'étudiant**_ : 4
+* _**Temps passé**_ : 30 heures séparer en deux phases : la phase conception (réalisation des diagrammes des classes et de cas d'utilisation afin de bien isoler la manière dont il fallait réaliser le jeu) et la phase réalisation (implémentation des classes précédemment développées en Java et programmation des différentes fonctions afin de réaliser notre jeu de Asteroids).
+* _**Ressources utilisés**_ : NetBeans, JAVA, framework crée par l'IUT, Tortoise SVN, Visual Paradigm
+
+![asteroids](https://user-images.githubusercontent.com/79921083/156267296-722bd1b6-bdab-4f67-8945-58d43ca80ada.jpg)
+
+## Apports
+J'ai apprécié réaliser ce projet car il m'a permis de comprendre la logique derrière les collisions dans les jeux vidéos ainsi que l'utilisation de différents référentiels pour créer des mouvements et des déplacements de projectiles. Également, j'ai pu apprendre à développer un jeu en utilisant un framework fourni en amont.
