@@ -71,7 +71,8 @@ J'ai apprécié réaliser ce projet car il m'a permis de comprendre la logique d
 * _**Temps passé**_ : environ 50 heures de travail en dehors des cours
 * _**Ressources utilisés**_ : Langage Java, EDI NetBeans, MySQL, WampServer
 
-![MeilleurSuiviProjet](https://user-images.githubusercontent.com/79921083/156268061-ac62e1a0-2dd3-4b74-ad0d-6141b7f02474.jpg)
+![acceuilLogiciel](https://user-images.githubusercontent.com/79921083/156268334-e1aa83d6-d8a9-4e6e-a9fb-458abcac1501.jpg)![loginMeilleurSuiviProjet](https://user-images.githubusercontent.com/79921083/156268300-824c970b-d445-48f0-b559-5827dbaba364.jpg)![MeilleurSuiviProjet](https://user-images.githubusercontent.com/79921083/156268061-ac62e1a0-2dd3-4b74-ad0d-6141b7f02474.jpg)![tech](https://user-images.githubusercontent.com/79921083/156268353-36138d26-04cc-40f8-9830-f781a87f56dc.jpg)
+
 
 ## Apports
 Ce projet m'a permis d'améliorer mes capacités de développement en JAVA et d'améliorer mes qualités sur la création d'interface graphique ainsi que de mettre en pratique les connaissances vues en cours.
