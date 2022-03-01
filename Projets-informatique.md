@@ -25,7 +25,7 @@ Ce projet m'a appris à bien structurer un site vitrine tout en sélectionnant l
 
 ## Présentation
 * _**Nom du projet**_ : Site Vitrine Stephen King
-* _**Mots-clés**_ : bureautique, CSS, HTML, C++, IHM
+* _**Mots-clés**_ : bureautique, CSS, HTML, IHM
 * _**Contexte**_ : projet réalisé lors du deuxième semestre de première année de DUT informatique dans le cadre du module d'Interface Homme-Machine. 
 * _**But**_ : réaliser un site en HTML et CSS sur un auteur de notre choix dans le but de vendre ses œuvres.
 
