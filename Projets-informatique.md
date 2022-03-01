@@ -6,6 +6,11 @@
 * **_Contexte_** : projet réalisé lors du premier semestre de première année de DUT informatique dans le cadre du module de Documents Numériques. 
 * **_But_** : réaliser un site à l'aide de Wordpress afin de présenter une entreprise et ses activités.
 
+Lors du premier semestre de première année de DUT Informatique, nous avions à réaliser un site vitrine d'une entreprise ou association dans le cadre du module de Documents Numériques. Ce site, réalisé à l'aide de WordPress, consistait à présenter l'entreprise et ses activités.
+Notre site devait comporter minimum dix pages et nous avions à en personnaliser l'apparence en utilisant des thèmes proposés et en implémentant un code CSS que nous avions créer.
+Parmi ces pages, il devait y avoir une page principale, un livre d'or, une page de contact, une page présentant le plan d'accès et les horaires d'ouverture, une page par prestation proposée, une page présentant les actualités, le site devait comporter des liens vers la page Facebook et différents articles de journaux et des liens de téléchargement de documents PDF. Nous devions également ajouter différents widgets pour dynamiser le site. Enfin, nous pouvions ajouter une traduction automatique vers d'autres langues.
+Mon site concernait la vente de kits de voyages pour des vacances dans le monde entier.
+
 ## Conditions de réalisation
 * **_Nombre d'étudiants_** : 1
 * **_Temps passé_** : 4 heures durant les travaux pratiques (2 séances) plus deux heures en dehors des cours pour améliorer le site.
