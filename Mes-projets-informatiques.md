@@ -57,3 +57,21 @@ Ce projet m'a permis de savoir quelles informations étaient nécessaires dans u
 
 ## Apports
 J'ai apprécié réaliser ce projet car il m'a permis de comprendre la logique derrière les collisions dans les jeux vidéos ainsi que l'utilisation de différents référentiels pour créer des mouvements et des déplacements de projectiles. Également, j'ai pu apprendre à développer un jeu en utilisant un framework fourni en amont.
+
+# Meilleur Suivi Projet
+
+## Présentation
+* _**Nom du projet**_ : Meilleur Suivi Projet
+* _**Mots-clés**_ : Orienté Objet, JAVA, framework, charte graphique, base de données, gestion de projet, travail en équipe, conception, IHM
+* _**Contexte**_ : Au cours du deuxième semestre, nous avions un nouveau projet tutoré à réaliser. Il s'agissait cette fois-ci, par groupe de 5 étudiants, de jouer le rôle de prestataires auprès d'un client qui souhaitait créer une application de gestion.
+* _**But**_ : Le but du projet est de découvrir, par la pratique, comment un projet de développement informatique est géré et planifié, et comment travailler efficacement en équipe sous la conduite d'un chef de projet. 
+
+## Conditions de réalisation
+* _**Nombre d'étudiant**_ : 5
+* _**Temps passé**_ : environ 50 heures de travail en dehors des cours
+* _**Ressources utilisés**_ : Langage Java, EDI NetBeans, MySQL, WampServer
+
+![MeilleurSuiviProjet](https://user-images.githubusercontent.com/79921083/156268061-ac62e1a0-2dd3-4b74-ad0d-6141b7f02474.jpg)
+
+## Apports
+Ce projet m'a permis d'améliorer mes capacités de développement en JAVA et d'améliorer mes qualités sur la création d'interface graphique ainsi que de mettre en pratique les connaissances vues en cours.
