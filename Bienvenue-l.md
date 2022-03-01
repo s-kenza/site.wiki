@@ -7,4 +7,6 @@ Passionnée par les nouvelles technologies depuis mon plus jeune âge, j’ai d�
 * **Emploi:** Étudiant en DUT
 * **Secteur d'activité:** Informatique
 
-## Mes projets informatiques
+Vous trouverez mes principaux travaux que j'ai pu réaliser au courant de ma formation ou durant mon temps libre en cliquant sur ce lien ci-dessous.
+
+--> ### Mes projets informatiques
