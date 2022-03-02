@@ -76,3 +76,22 @@ J'ai apprécié réaliser ce projet car il m'a permis de comprendre la logique d
 
 ## Apports
 Ce projet m'a permis d'améliorer mes capacités de développement en JAVA et d'améliorer mes qualités sur la création d'interface graphique ainsi que de mettre en pratique les connaissances vues en cours.
+
+# Stardew Valley
+
+## Présentation
+* **_Nom du projet_** : IA pour stardew valley
+* **_Mots-clés_** : Graphes, intelligence artificielle, java, Jeu Vidéo, automates
+* **_Contexte_** : Dans le cadre des cours de Graphes, les enseignants nous ont demandés de réaliser une intelligence artificielle allant d'un point A à un point B. 
+* **_But_** : Ce projet nous a permis de développer une IA qui agit comme le ferait un joueur dans un jeu.
+
+## Conditions de réalisation
+* _**Nombre d'étudiant**_ : 1
+* _**Temps passé**_ : 25 heures avec 18 heures en cours.
+* _**Ressources utilisés**_ : Netbeans, Java
+
+![stardew](https://user-images.githubusercontent.com/79921083/156460484-0173b165-b396-4226-8bd1-421859a971fb.jpg)
+![Capture PNG](https://user-images.githubusercontent.com/79921083/156460502-27e7773c-c472-4dbb-8378-c0fe49cad430.png)
+
+## Apports
+Ce projet m'a permis de découvrir le principe fondamental de fonctionnement d'une intelligence artificielle mais aussi à renforcer ma persévérance puisqu'il a fallu que je cherche d'où provenait les nombreux bugs qui se présentaient lors de la programmation. Il m'a aussi appris à être plus autonome et à chercher les solutions toute seule.
