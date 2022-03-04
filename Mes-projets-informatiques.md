@@ -29,6 +29,8 @@ Ce projet m'a appris à bien structurer un site vitrine tout en sélectionnant l
 * _**Contexte**_ : projet réalisé lors du deuxième semestre de première année de DUT informatique dans le cadre du module d'Interface Homme-Machine. 
 * _**But**_ : réaliser un site en HTML et CSS sur un auteur de notre choix dans le but de vendre ses œuvres.
 
+Le but de ce projet était de réaliser un site vitrine permettant à un auteur d'exposer ses créations afin de promouvoir et vendre ses œuvres sur internet. De cette manière, il est possible de toucher un plus large public et surtout de mettre en valeur le contenu.
+
 ## Conditions de réalisation
 * _**Nombre d'étudiant**_ : 1
 * _**Temps passé**_ : 4 heures durant les travaux pratiques et 2 heures en dehors des cours.
