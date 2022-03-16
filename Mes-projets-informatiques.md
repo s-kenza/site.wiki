@@ -41,6 +41,27 @@ Le but de ce projet était de réaliser un site vitrine permettant à un auteur 
 ## Apports
 Ce projet m'a permis de savoir quelles informations étaient nécessaires dans un site vitrine et comment le structurer. 
 
+# CaloriesCounter
+
+## Présentation
+* _**Nom du projet**_ : CaloriesCounter
+* _**Mots-clés**_ : IHM, maquette graphique, Photoshop, cahier des charges
+* _**Contexte**_ : Projet de module de programmation orientée objet 
+* _**But**_ : Établir un outil permettant le calcul des calories d'un utilisateur en concevant des maquettes, des designs tout en optimisant l'expérience utilisateur et faciliter sa navigation sur l'outil. Le travail finalisé devait tenir dans un rapport et comporter plusieurs étapes telles que l'explication du fonctionnement du dispositif, un dressage de profils types des clients ciblés, un exemple de contexte d'utilisation de l'application, un modèle de tâches détaillées d'une suite de séquence ainsi qu'un prototype.
+
+## Conditions de réalisation
+* _**Nombre d'étudiant**_ : 1
+* _**Temps passé**_ : 8 heures
+* _**Ressources utilisés**_ : Word, Photoshop, éléments graphiques (logo, images, pictos...)
+
+![Capture d’écran 2022-03-16 223126](https://user-images.githubusercontent.com/79921083/158694801-0b071a71-e1c3-4a20-9b3c-4830fc53fb77.png)
+![Capture d’écran 2022-03-16 223222](https://user-images.githubusercontent.com/79921083/158694815-7e435828-07b5-4be8-bee2-051a45871b0e.png)
+![Capture d’écran 2022-03-16 223240](https://user-images.githubusercontent.com/79921083/158694824-d851082a-8a21-44ea-8761-bc46baaa1015.png)
+![Capture d’écran 2022-03-16 223258](https://user-images.githubusercontent.com/79921083/158694837-9bbd0a6e-d11c-42e7-ac42-1b98bba90f24.png)
+
+
+## Apports
+J'ai apprécié réaliser ce projet car il m'a permis de laisser libre cours à mon imagination et à modéliser des éléments graphiques et réaliser le design d'une application tout en répondant à un besoin d'un client.
 
 # JavaGame
 
@@ -49,6 +70,7 @@ Ce projet m'a permis de savoir quelles informations étaient nécessaires dans u
 * _**Mots-clés**_ : JAVA, POO, framework, jeu
 * _**Contexte**_ : Projet de module de programmation orientée objet 
 * _**But**_ : Créer un jeu inspiré d'Asteroids
+
 
 ## Conditions de réalisation
 * _**Nombre d'étudiant**_ : 4
