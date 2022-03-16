@@ -54,7 +54,7 @@ Ce projet m'a permis de savoir quelles informations étaient nécessaires dans u
 * _**Temps passé**_ : 8 heures
 * _**Ressources utilisés**_ : Word, Photoshop, éléments graphiques (logo, images, pictos...)
 
-![Capture d’écran 2022-03-16 223126](https://user-images.githubusercontent.com/79921083/158694801-0b071a71-e1c3-4a20-9b3c-4830fc53fb77.png)
+![Capture d’écran 2022-03-16 223126](https://user-images.githubusercontent.com/79921083/158695655-018ee434-4a2c-4641-89e6-72fd2bdd2b6e.png)
 ![Capture d’écran 2022-03-16 223222](https://user-images.githubusercontent.com/79921083/158694815-7e435828-07b5-4be8-bee2-051a45871b0e.png)
 ![Capture d’écran 2022-03-16 223240](https://user-images.githubusercontent.com/79921083/158694824-d851082a-8a21-44ea-8761-bc46baaa1015.png)
 ![Capture d’écran 2022-03-16 223258](https://user-images.githubusercontent.com/79921083/158694837-9bbd0a6e-d11c-42e7-ac42-1b98bba90f24.png)
