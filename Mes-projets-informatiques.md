@@ -19,7 +19,7 @@ Mon site concernait la vente de kits de voyages pour des vacances dans le monde 
 ![Capture web_28-5-2021_83719_grp-125 iq iut21 u-bourgogne fr jpeg 1](https://user-images.githubusercontent.com/79921083/156228360-a2703311-5264-494c-8d19-da0bef77aea3.jpeg)
 
 ## Apports
-Ce projet m'a appris à bien structurer un site vitrine tout en sélectionnant les informations utiles que je souhaitais communiquer aux visiteurs. Le projet m'a donc appris une double démarche : séduire les clients finaux et les encourager à se rendre sur le site pour acheter le produit tout en séduisant de nouveaux revendeurs.
+Ce projet m'a appris à bien structurer un site vitrine tout en sélectionnant les informations utiles que je souhaitais communiquer aux visiteurs. Le projet m'a donc appris une double démarche : séduire les clients finaux et les encourager à se rendre sur le site pour acheter le produit tout en séduisant de nouveaux consommateurs.
 
 # Stephen King Store
 
