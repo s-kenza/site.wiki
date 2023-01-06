@@ -59,8 +59,8 @@ Ce projet m'a permis de savoir quelles informations étaient nécessaires à pr�
 ![Capture d’écran 2022-03-16 223240](https://user-images.githubusercontent.com/79921083/158694824-d851082a-8a21-44ea-8761-bc46baaa1015.png)
 ![Capture d’écran 2022-03-16 223258](https://user-images.githubusercontent.com/79921083/158694837-9bbd0a6e-d11c-42e7-ac42-1b98bba90f24.png)
 
+## Résultat
 **Le rapport :** [CaloriesCounter.pdf](https://github.com/s-kenza/site/files/8274296/CaloriesCounter.pdf)
-
 
 ## Apports
 J'ai apprécié réaliser ce projet car il m'a permis de laisser libre cours à mon imagination et à modéliser des éléments graphiques et réaliser le design d'une application tout en répondant à un besoin d'un client.
