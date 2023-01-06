@@ -39,7 +39,7 @@ Le but de ce projet était de réaliser un site vitrine permettant à un auteur 
 ![E - Maquette SCHULER](https://user-images.githubusercontent.com/79921083/156230119-994b2abc-367e-494e-ac8e-a38ac828889e.png)
 
 ## Apports
-Ce projet m'a permis de savoir quelles informations étaient nécessaires dans un site vitrine et comment le structurer. 
+Ce projet m'a permis de savoir quelles informations étaient nécessaires à présenter dans un site vitrine et comment les structurer. 
 
 # CaloriesCounter
 
